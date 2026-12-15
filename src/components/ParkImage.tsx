@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Mountain } from 'lucide-react';
 
 interface ParkImageProps {
@@ -15,6 +15,10 @@ export const ParkImage: React.FC<ParkImageProps> = ({
   fallbackTitle,
 }) => {
   const [hasError, setHasError] = useState(false);
+  
+  useEffect(() => {
+  setHasError(false);
+}, [src]);
 
   if (hasError || !src) {
     return (

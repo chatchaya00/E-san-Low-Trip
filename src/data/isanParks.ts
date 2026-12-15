@@ -1,13 +1,36 @@
 import { NationalPark } from '../types/park';
 
-export const HERO_IMAGE = '/src/assets/images/hero_isan_passport_1794883916090.jpg';
-export const TRAVELER_AVATAR = '/src/assets/images/traveler_avatar_1794883918304.jpg';
+export const HERO_IMAGE = '/assets/images/hero_isan_passport_1794883916090.jpg';
+export const TRAVELER_AVATAR = '/assets/images/traveler_avatar_1794883918304.jpg';
 
-const IMG_PHA_TAEM = '/src/assets/images/park_pha_taem_1794883917125.jpg';
-const IMG_PA_HIN_NGAM = '/src/assets/images/park_pa_hin_ngam_1794883917411.jpg';
-const IMG_WATERFALL = '/src/assets/images/park_waterfall_forest_1794883917504.jpg';
-const IMG_PHU_LANGKA = '/src/assets/images/park_phu_langka_1794883917494.jpg';
-const IMG_PLATEAU = '/src/assets/images/hero_isan_passport_1794883916090.jpg';
+const IMG_WATERFALL = '/assets/images/park_waterfall_forest_1794883917504.jpg';
+const IMG_PLATEAU = '/assets/images/hero_isan_passport_1794883916090.jpg';
+const IMG_KAENG_TANA = '/assets/images/kaeng-tana-01.png'
+const IMG_KHAO_PHRA_WIHAN = '/assets/images/khao-phra-wihan01.png'
+const IMG_KHAO_YAI = '/assets/images/khao-yai-01.jpg'
+const IMG_TAT_TON = '/assets/images/tat-ton-01.png'
+const IMG_SAI_THONG = '/assets/images/sai-thong-01.jpg'
+const IMG_NA_YUNG_NAM_SOM = '/assets/images/na-yung-nam-som-01.jpg'
+const IMG_NAM_PHONG = '/assets/images/nam-phong-01.jpg'
+const IMG_PA_HIN_NGAM = '/assets/images/pa-hin-ngam-01.jpg'
+const IMG_PHA_TAEM = '/assets/images/pha-taem-01.png'
+const IMG_PHU_KRADUENG = '/assets/images/phu-kradueng-01.jpg'
+const IMG_PHU_KAO_PHU_PHAN_KHAM = '/assets/images/phu-kao-phu-phan-kham-01.jpg'
+const IMG_PHU_CHONG_NA_YOI = '/assets/images/phu-chong-na-yoi-01.jpg'
+const IMG_PHA_THOEP = '/assets/images/phu-pha-thoep-01.jpg'
+const IMG_PHU_PHA_MAN = '/assets/images/phu-pha-man-01.jpg'
+const IMG_PHU_PHA_YON = '/assets/images/phu-pha-yon-01.jpg'
+const IMG_PHU_PHA_LEK = '/assets/images/phu-pha-lek-01.png'
+const IMG_PHU_PHAN = '/assets/images/phu-phan-01.jpg'
+const IMG_PHU_RUEA = '/assets/images/phu-ruea-01.jpg'
+const IMG_PHU_LANGKA = '/assets/images/phu-langka-01.jpg'
+const IMG_PHU_LAEN_KHA = '/assets/images/phu-laen-kha-01.jpg'
+const IMG_PHU_WIANG = '/assets/images/phu-wiang-01.jpg'
+const IMG_PHU_SA_DOK_BUA = '/assets/images/phu-sa-dok-bua-01.png'
+const IMG_PHU_SUAN_SAI = '/assets/images/phu-suan-sai-01.jpg'
+const IMG_PHU_HIN_CHOM_THAT = '/assets/images/phu-hin-chom-that-01.png'
+const IMG_THAP_LAN = '/assets/images/thap-lan-01.jpg'
+const IMG_TA_PHRAYA = '/assets/images/ta-phraya-01.png'
 
 export const ISAN_NATIONAL_PARKS: NationalPark[] = [
   {
@@ -19,7 +42,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['อุบลราชธานี'],
     primaryProvince: 'อุบลราชธานี',
     subRegion: 'อีสานใต้',
-    coverImage: IMG_PHA_TAEM,
+    coverImage: '/assets/images/kaeng-tana-01.png',
+    galleryImages: [
+      '/assets/images/kaeng-tana-01.png',
+      '/assets/images/kaeng-tana-02.jpeg',
+      '/assets/images/kaeng-tana-03.jpg',
+    ],
     history:
       'ประกาศจัดตั้งเมื่อปี พ.ศ. 2524 ครอบคลุมพื้นที่ป่าและลุ่มแม่น้ำมูลในอำเภอโขงเจียมและสิรินธร มีชื่อเสียงจากแก่งหินขนาดใหญ่กลางแม่น้ำมูลและสะพานแขวนข้ามแม่น้ำสายสำคัญของอุบลราชธานี',
     highlights: ['แก่งตะนะกลางลำน้ำมูล', 'สะพานแขวนแก่งตะนะ', 'ถ้ำพระและลานหินทราย', 'จุดชมบรรจบแม่น้ำสองสี'],
@@ -44,7 +72,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['ศรีสะเกษ', 'อุบลราชธานี'],
     primaryProvince: 'ศรีสะเกษ',
     subRegion: 'อีสานใต้',
-    coverImage: IMG_PHA_TAEM,
+    coverImage: '/assets/images/khao-phra-wihan01.png',
+    galleryImages: [
+      '/assets/images/khao-phra-wihan01.png',
+      '/assets/images/khao-phra-wihan02.jpeg',
+      '/assets/images/khao-phra-wihan03.jpg',
+    ],
     history:
       'ตั้งอยู่ตามแนวเทือกเขาพนมดงรัก ประกาศเป็นอุทยานแห่งชาติในปี พ.ศ. 2541 โดดเด่นด้วยหน้าผาหินทรายสูงชันและร่องรอยอารยธรรมขอมโบราณริมพรมแดนไทย-กัมพูชา',
     highlights: ['ผามออีแดง', 'ภาพสลักหินนูนต่ำอายุกว่า 1,500 ปี', 'สถูปคู่หินทราย', 'ทะเลหมอกพนมดงรัก'],
@@ -69,7 +102,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['นครราชสีมา'],
     primaryProvince: 'นครราชสีมา',
     subRegion: 'ชายแดนตะวันตก-เขาใหญ่',
-    coverImage: IMG_WATERFALL,
+    coverImage: '/assets/images/khao-yai-01.jpg',
+    galleryImages: [
+      '/assets/images/khao-yai-01.jpg',
+      '/assets/images/khao-yai-02.jpg',
+      '/assets/images/khao-yai-03.jpg',
+    ],
     history:
       'อุทยานแห่งชาติแห่งแรกของประเทศไทย จัดตั้งเมื่อปี พ.ศ. 2505 และได้รับการขึ้นทะเบียนเป็นมรดกโลกทางธรรมชาติกลุ่มป่าดงพญาเย็น-เขาใหญ่ อุดมด้วยป่าดงดิบและสัตว์ป่านานาชนิด',
     highlights: ['น้ำตกเหวนรกและน้ำตกเหวสุวัต', 'หอดูสัตว์หนองผักชี', 'จุดชมวิวผาเดียวดาย', 'เส้นทางศึกษาธรรมชาติป่าดิบชื้น'],
@@ -94,7 +132,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['ชัยภูมิ'],
     primaryProvince: 'ชัยภูมิ',
     subRegion: 'ชายแดนตะวันตก-เขาใหญ่',
-    coverImage: IMG_WATERFALL,
+    coverImage: '/assets/images/tat-ton-01.png',
+    galleryImages: [
+      '/assets/images/tat-ton-01.png',
+      '/assets/images/tat-ton-02.jpg',
+      '/assets/images/tat-ton-03.jpg',
+    ],
     history:
       'ตั้งอยู่บนเทือกเขาภูแลนคา จังหวัดชัยภูมิ ประกาศจัดตั้งเมื่อปี พ.ศ. 2523 มีน้ำตกตาดโตนเป็นลานหินกว้างไหลลดหลั่นสวยงามตลอดทั้งปี โดยเฉพาะช่วงฤดูฝน',
     highlights: ['น้ำตกตาดโตน', 'น้ำตกผาเอียง', 'ศาลเจ้าพ่อตาดโตน', 'ลานป่าเต็งรังและลานหิน'],
@@ -119,7 +162,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['ชัยภูมิ'],
     primaryProvince: 'ชัยภูมิ',
     subRegion: 'ชายแดนตะวันตก-เขาใหญ่',
-    coverImage: IMG_PA_HIN_NGAM,
+    coverImage: '/assets/images/sai-thong-01.jpg',
+    galleryImages: [
+      '/assets/images/sai-thong-01.jpg',
+      '/assets/images/sai-thong-02.jpg',
+      '/assets/images/sai-thong-03.jpg',
+    ],
     history:
       'ครอบคลุมพื้นที่ป่าเขาพังเหยในอำเภอหนองบัวระเหว ประกาศเป็นอุทยานแห่งชาติในปี พ.ศ. 2535 เป็นแหล่งทุ่งดอกกระเจียวสีชมพูและสีขาวที่บานสะพรั่งคู่ผาหินท้าทายสายหมอก',
     highlights: ['ทุ่งบัวสวรรค์ (ทุ่งดอกกระเจียว)', 'ผาหำหดจุดชมวิวหน้าผา', 'น้ำตกไทรทอง', 'เส้นทางเดินป่าสันเขาพังเหย'],
@@ -144,7 +192,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['อุดรธานี', 'เลย', 'หนองคาย'],
     primaryProvince: 'อุดรธานี',
     subRegion: 'อีสานเหนือ',
-    coverImage: IMG_WATERFALL,
+    coverImage: '/assets/images/na-yung-nam-som-01.jpg',
+    galleryImages: [
+      '/assets/images/na-yung-nam-som-01.jpg',
+      '/assets/images/na-yung-nam-som-02.jpg',
+      '/assets/images/na-yung-nam-som-03.jpg',
+    ],
     history:
       'ผืนป่าต้นน้ำรอยต่อสามจังหวัดในอีสานตอนบน มีสภาพป่าดิบแล้งและป่าเบญจพรรณที่สมบูรณ์ เป็นถิ่นอาศัยของนกยูงไทยและสายน้ำตกยูงทองอันเงียบสงบ',
     highlights: ['น้ำตกยูงทอง', 'จุดชมวิวผาแดง', 'เส้นทางส่องนกและผีเสื้อ', 'ป่าต้นน้ำลำห้วยโสม'],
@@ -169,7 +222,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['ขอนแก่น', 'ชัยภูมิ'],
     primaryProvince: 'ขอนแก่น',
     subRegion: 'อีสานกลาง',
-    coverImage: IMG_PHU_LANGKA,
+    coverImage: '/assets/images/nam-phong-01.jpg',
+    galleryImages: [
+      '/assets/images/nam-phong-01.jpg',
+      '/assets/images/nam-phong-02.jpg',
+      '/assets/images/nam-phong-03.jpg',
+    ],
     history:
       'โอบล้อมอ่างเก็บน้ำเขื่อนอุบลรัตน์ตามแนวเทือกเขาภูพานคำ ประกาศจัดตั้งในปี พ.ศ. 2543 โดดเด่นด้วยหน้าผาหินทรายที่มองเห็นทิวทัศน์เวิ้งน้ำกว้างใหญ่สุดสายตา',
     highlights: ['จุดชมวิวหินช้างสี', 'ผาตะวันตกและผาสวรรค์', 'ทัศนียภาพเขื่อนอุบลรัตน์', 'ลานกางเต็นท์ริมหน้าผา'],
@@ -194,7 +252,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['ชัยภูมิ'],
     primaryProvince: 'ชัยภูมิ',
     subRegion: 'ชายแดนตะวันตก-เขาใหญ่',
-    coverImage: IMG_PA_HIN_NGAM,
+    coverImage: '/assets/images/pa-hin-ngam-01.jpg',
+    galleryImages: [
+      '/assets/images/pa-hin-ngam-01.jpg',
+      '/assets/images/pa-hin-ngam-02.jpg',
+      '/assets/images/pa-hin-ngam-03.jpg',
+    ],
     history:
       'ประกาศจัดตั้งเมื่อปี พ.ศ. 2550 ณ อำเภอเทพสถิต ขึ้นชื่อเรื่องประติมากรรมหินทรายที่ถูกกัดเซาะโดยธรรมชาติและทุ่งดอกกระเจียวสีชมพูอมม่วงกลางสายหมอกฤดูฝน',
     highlights: ['ทุ่งดอกกระเจียวป่าหินงาม', 'ลานหินงามรูปร่างแปลกตา', 'จุดชมวิวสุดแผ่นดิน', 'น้ำตกเทพพนา'],
@@ -219,7 +282,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['อุบลราชธานี'],
     primaryProvince: 'อุบลราชธานี',
     subRegion: 'อีสานใต้',
-    coverImage: IMG_PHA_TAEM,
+    coverImage: '/assets/images/pha-taem-01.png',
+    galleryImages: [
+      '/assets/images/pha-taem-01.png',
+      '/assets/images/pha-taem-02.jpg',
+      '/assets/images/pha-taem-03.jpg',
+    ],
     history:
       'ดินแดนที่เห็นแสงแรกของดวงอาทิตย์ก่อนใครในสยาม ประกาศจัดตั้งในปี พ.ศ. 2534 เก็บรักษาภาพเขียนสีโบราณยุคก่อนประวัติศาสตร์ยาวกว่า 180 เมตรริมแม่น้ำโขง',
     highlights: ['ภาพเขียนสีก่อนประวัติศาสตร์ผาแต้ม', 'เสาเฉลียงมหัศจรรย์ทางธรณีวิทยา', 'ผาชนะไดจุดรับแสงแรก', 'น้ำตกสร้อยสวรรค์'],
@@ -244,7 +312,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['เลย'],
     primaryProvince: 'เลย',
     subRegion: 'อีสานเหนือ',
-    coverImage: IMG_PLATEAU,
+    coverImage: '/assets/images/phu-kradueng-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-kradueng-01.jpg',
+      '/assets/images/phu-kradueng-02.jpg',
+      '/assets/images/phu-kradueng-03.jpg',
+    ],
     history:
       'อุทยานแห่งชาติลำดับที่ 2 ของประเทศไทย จัดตั้งปี พ.ศ. 2505 โดดเด่นด้วยภูเขาหินทรายยอดตัดรูปใบบอน มีทุ่งสนสามใบและใบเมเปิ้ลแดงอันเป็นตำนานของนักเดินป่าไทย',
     highlights: ['ผานกแอ่นชมทะเลหมอก', 'ผาหล่มสักชมพระอาทิตย์ตก', 'น้ำตกเพ็ญพบใหม่และใบเมเปิ้ลแดง', 'ซำแฮกสู่ยอดภู'],
@@ -269,7 +342,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['หนองบัวลำภู', 'ขอนแก่น'],
     primaryProvince: 'หนองบัวลำภู',
     subRegion: 'อีสานเหนือ',
-    coverImage: IMG_PHU_LANGKA,
+    coverImage: '/assets/images/phu-kao-phu-phan-kham-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-kao-phu-phan-kham-01.jpg',
+      '/assets/images/phu-kao-phu-phan-kham-02.jpg',
+      '/assets/images/phu-kao-phu-phan-kham-03.jpg',
+    ],
     history:
       'ครอบคลุมภูเขาสองลูกคือภูเก้าที่มีลักษณะเหมือนแอ่งกระทะและภูพานคำริมเขื่อนอุบลรัตน์ ประกาศจัดตั้งเมื่อปี พ.ศ. 2528 มีแหล่งฟอสซิลรอยเท้าไดโนเสาร์โบราณ',
     highlights: ['หอสวรรค์ชมวิวเขื่อนอุบลรัตน์', 'หลุมขุดค้นรอยเท้าไดโนเสาร์', 'น้ำตกตาดฟ้า', 'ลานหินมเหยงค์'],
@@ -294,7 +372,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['อุบลราชธานี'],
     primaryProvince: 'อุบลราชธานี',
     subRegion: 'อีสานใต้',
-    coverImage: IMG_WATERFALL,
+    coverImage: '/assets/images/phu-chong-na-yoi-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-chong-na-yoi-01.jpg',
+      '/assets/images/phu-chong-na-yoi-02.jpg',
+      '/assets/images/phu-chong-na-yoi-03.jpg',
+    ],
     history:
       'ตั้งอยู่ ณ จุดบรรจบสามเหลี่ยมมรกต (ไทย-ลาว-กัมพูชา) ในอำเภอนาจะหลวย ประกาศจัดตั้งปี พ.ศ. 2530 อุดมสมบูรณ์ด้วยป่าดิบชื้น น้ำตกสูงตระหง่าน และกุ้งเดินขบวนอันเลื่องชื่อ',
     highlights: ['น้ำตกห้วยหลวง (ถ้ำบักเตว)', 'ลานหินพลาญยาวและสวนหิน', 'ปรากฏการณ์กุ้งเดินขบวน (ก.ย.)', 'จุดชมวิวผาผึ้ง'],
@@ -319,7 +402,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['มุกดาหาร'],
     primaryProvince: 'มุกดาหาร',
     subRegion: 'อีสานกลาง',
-    coverImage: IMG_PHU_LANGKA,
+    coverImage: '/assets/images/phu-pha-thoep-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-pha-thoep-01.jpg',
+      '/assets/images/phu-pha-thoep-02.jpg',
+      '/assets/images/phu-pha-thoep-03.jpg',
+    ],
     history:
       'เดิมชื่ออุทยานแห่งชาติมุกดาหาร จัดตั้งเมื่อปี พ.ศ. 2531 มีกลุ่มโขดหินทรายซ้อนเรียงกันอย่างน่าอัศจรรย์คล้ายเพิงผาและดอกเห็ดจากฝีมือลมฝนกว่าหลายล้านปี',
     highlights: ['กลุ่มหินเทิบและลานมุจลินท์', 'ถ้ำฝ่ามือแดงภาพเขียนโบราณ', 'ทุ่งดอกไม้ป่าบนลานหิน (ปลายฝน)', 'น้ำตกวังเดือนห้า'],
@@ -344,7 +432,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['ขอนแก่น', 'เลย'],
     primaryProvince: 'ขอนแก่น',
     subRegion: 'อีสานกลาง',
-    coverImage: IMG_PHU_LANGKA,
+    coverImage: '/assets/images/phu-pha-man-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-pha-man-01.jpg',
+      '/assets/images/phu-pha-man-02.jpg',
+      '/assets/images/phu-pha-man-03.jpg',
+    ],
     history:
       'ประกาศจัดตั้งในปี พ.ศ. 2534 โดดเด่นด้วยแนวเทือกเขาหินปูนสูงชันเรียงตัวคล้ายผ้าม่านยักษ์ ถ้ำค้างคาวขนาดมหึมา และสระมรกตสีฟ้าครามใต้วิวม่านเขา',
     highlights: ['ถ้ำค้างคาวชมฝูงค้างคาวนับล้านตัว', 'บลูลากูนภูผาม่าน', 'ถ้ำพญานาคราช', 'น้ำตกตาดใหญ่'],
@@ -369,7 +462,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['สกลนคร'],
     primaryProvince: 'สกลนคร',
     subRegion: 'อีสานเหนือ',
-    coverImage: IMG_WATERFALL,
+    coverImage: '/assets/images/phu-pha-yon-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-pha-yon-01.jpg',
+      '/assets/images/phu-pha-yon-02.png',
+      '/assets/images/phu-pha-yon-03.png',
+    ],
     history:
       'ครอบคลุมเทือกเขาภูพานด้านใต้ในจังหวัดสกลนคร นครพนม และมุกดาหาร ประกาศจัดตั้งปี พ.ศ. 2531 มีอ่างเก็บน้ำห้วยหวดและภาพแกะสลักหินก่อนประวัติศาสตร์บนผายล',
     highlights: ['หน้าผาพญาเต่างอยและภาพสลักผายล', 'อ่างเก็บน้ำห้วยหวด', 'น้ำตกคำน้ำสร้าง', 'ลานดุสิตาดอกไม้ป่า'],
@@ -394,7 +492,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['สกลนคร', 'อุดรธานี', 'กาฬสินธุ์'],
     primaryProvince: 'สกลนคร',
     subRegion: 'อีสานเหนือ',
-    coverImage: IMG_PLATEAU,
+    coverImage: '/assets/images/phu-pha-lek-01.png',
+    galleryImages: [
+      '/assets/images/phu-pha-lek-01.png',
+      '/assets/images/phu-pha-lek-02.jpg',
+      '/assets/images/phu-pha-lek-03.jpg',
+    ],
     history:
       'เทือกเขาภูพานตอนกลาง ประกาศจัดตั้งปี พ.ศ. 2552 มีผาหินเหล็กไหลสีเข้มและรอยเท้าไดโนเสาร์โบราณบนลานหินทรายสูง พร้อมจุดชมวิวทะเลหมอกผาสุริยันต์',
     highlights: ['ผาสุริยันต์ชมพระอาทิตย์ขึ้น', 'ลานอุษาสวรรค์', 'รอยเท้าไดโนเสาร์ภูผาเหล็ก', 'โขงชะโนดผาเหล็ก'],
@@ -419,7 +522,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['สกลนคร', 'กาฬสินธุ์'],
     primaryProvince: 'สกลนคร',
     subRegion: 'อีสานเหนือ',
-    coverImage: IMG_WATERFALL,
+    coverImage: '/assets/images/phu-phan-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-phan-01.jpg',
+      '/assets/images/phu-phan-02.jpg',
+      '/assets/images/phu-phan-03.jpg',
+    ],
     history:
       'เทือกเขาคู่บ้านคู่เมืองชาวสกลนครและกาฬสินธุ์ ประกาศจัดตั้งปี พ.ศ. 2515 มีความสำคัญทั้งด้านนิเวศวิทยาป่าเต็งรังและประวัติศาสตร์แห่งขุนเขาอีสาน',
     highlights: ['ผานางเมิน', 'โค้งปิ้งงูถนนสายคดเคี้ยว', 'น้ำตกปรีชาสุขสันต์', 'ถ้ำเสรีไทย'],
@@ -444,7 +552,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['เลย'],
     primaryProvince: 'เลย',
     subRegion: 'อีสานเหนือ',
-    coverImage: IMG_PLATEAU,
+    coverImage: '/assets/images/phu-ruea-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-ruea-01.jpg',
+      '/assets/images/phu-ruea-02.jpeg',
+      '/assets/images/phu-ruea-03.jpg',
+    ],
     history:
       'ประกาศจัดตั้งปี พ.ศ. 2522 มีรูปร่างชะง่อนผาคล้ายหัวเรือใหญ่ ยอดภูอากาศหนาวเย็นตลอดปีจนได้สมญาว่าเป็น "เมืองหนาวแห่งสยาม" พร้อมป่าสนสองใบและทุ่งกุหลาบป่า',
     highlights: ['ยอดภูเรือ 1,365 เมตรและปรอทยักษ์', 'ผาโหล่นน้อยชมทะเลหมอก', 'ผาซำทองและทุ่งดอกไม้ป่า', 'ลานหินขันหมาก'],
@@ -469,7 +582,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['นครพนม', 'บึงกาฬ'],
     primaryProvince: 'นครพนม',
     subRegion: 'อีสานเหนือ',
-    coverImage: IMG_PHU_LANGKA,
+    coverImage: '/assets/images/phu-langka-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-langka-01.jpg',
+      '/assets/images/phu-langka-02.jpg',
+      '/assets/images/phu-langka-03.jpg',
+    ],
     history:
       'ผืนป่าศักดิ์สิทธิ์ริมฝั่งแม่น้ำโขงครอบคลุมอำเภอบ้านแพงและบึงโขงหลง ประกาศจัดตั้งปี พ.ศ. 2545 มีหินเกล็ดพญานาคและถ้ำนาคาอันเลื่องชื่อด้านธรณีวิทยาและความศรัทธา',
     highlights: ['ถ้ำนาคาและหินเกล็ดพญานาค', 'เจดีย์กองข้าวศรีบุญเนาว์', 'น้ำตกตาดขามและน้ำตกตาดโพธิ์', 'ผาใจขาด'],
@@ -494,7 +612,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['ชัยภูมิ'],
     primaryProvince: 'ชัยภูมิ',
     subRegion: 'ชายแดนตะวันตก-เขาใหญ่',
-    coverImage: IMG_PA_HIN_NGAM,
+    coverImage: '/assets/images/phu-laen-kha-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-laen-kha-01.jpg',
+      '/assets/images/phu-laen-kha-02.jpg',
+      '/assets/images/phu-laen-kha-03.jpg',
+    ],
     history:
       'ประกาศจัดตั้งปี พ.ศ. 2550 เป็นที่ตั้งของ "มอหินขาว" สโตนเฮนจ์เมืองไทย กลุ่มแท่งหินทรายสีขาวขนาดมหึมาตั้งตระหง่านกลางทุ่งหญ้าบนสันเขาชัยภูมิ',
     highlights: ['มอหินขาว (Stonehenge เมืองไทย)', 'กลุ่มหินโขลงช้างและเสาหิน 5 ต้น', 'จุดชมวิวผาหัวนาค', 'ลานดูดาวมอหินขาว'],
@@ -519,7 +642,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['ขอนแก่น'],
     primaryProvince: 'ขอนแก่น',
     subRegion: 'อีสานกลาง',
-    coverImage: IMG_PHU_LANGKA,
+    coverImage: '/assets/images/phu-wiang-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-wiang-01.jpg',
+      '/assets/images/phu-wiang-02.jpg',
+      '/assets/images/phu-wiang-03.jpg',
+    ],
     history:
       'แอ่งหุบเขาโบราณที่ค้นพบซากฟอสซิลไดโนเสาร์สายพันธุ์ใหม่ของโลก "ภูเวียงโกซอรัส สิรินธรเน" จัดตั้งเป็นอุทยานแห่งชาติเมื่อปี พ.ศ. 2534',
     highlights: ['หลุมขุดค้นฟอสซิลไดโนเสาร์ 9 หลุม', 'ผาชมตะวันและสุสานหอยล้านปี', 'น้ำตกตาดฟ้า', 'ลานหินปุ่ม'],
@@ -544,7 +672,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['มุกดาหาร', 'ยโสธร', 'อำนาจเจริญ'],
     primaryProvince: 'มุกดาหาร',
     subRegion: 'อีสานกลาง',
-    coverImage: IMG_PA_HIN_NGAM,
+    coverImage: '/assets/images/phu-sa-dok-bua-01.png',
+    galleryImages: [
+      '/assets/images/phu-sa-dok-bua-01.png',
+      '/assets/images/phu-sa-dok-bua-02.jpg',
+      '/assets/images/phu-sa-dok-bua-03.jpg',
+    ],
     history:
       'ครอบคลุมป่ารอยต่อ 3 จังหวัด ประกาศจัดตั้งปี พ.ศ. 2535 มีลานหินบนยอดภูผาแต้มและแอ่งน้ำธรรมชาติที่มีดอกบัวสีชมพูเบ่งบานอยู่บนยอดเขาสูง',
     highlights: ['สระดอกบัวธรรมชาติบนยอดภู', 'ลานหินภูผาแต้ม', 'ผามะนาวและถ้ำผาพะเนียง', 'จุดชมวิว 3 จังหวัด'],
@@ -569,7 +702,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['เลย'],
     primaryProvince: 'เลย',
     subRegion: 'อีสานเหนือ',
-    coverImage: IMG_PLATEAU,
+    coverImage: '/assets/images/phu-suan-sai-01.jpg',
+    galleryImages: [
+      '/assets/images/phu-suan-sai-01.jpg',
+      '/assets/images/phu-suan-sai-02.jpeg',
+      '/assets/images/phu-suan-sai-03.jpg',
+    ],
     history:
       'เดิมชื่ออุทยานแห่งชาตินาแห้ว ตั้งอยู่ติดพรมแดนไทย-ลาวในอำเภอนาแห้ว จังหวัดเลย จัดตั้งปี พ.ศ. 2537 เป็นผืนป่าดิบเขาอันเงียบสงบและแหล่งดูนกหายาก',
     highlights: ['เนิน 1408 และเนิน 1255 ชมทะเลหมอก', 'น้ำตกตาดเหืองพรมแดนไทย-ลาว', 'น้ำตกช้างตก', 'เส้นทางศึกษาธรรมชาติพญาไม้'],
@@ -594,7 +732,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['อุดรธานี'],
     primaryProvince: 'อุดรธานี',
     subRegion: 'อีสานเหนือ',
-    coverImage: IMG_PHU_LANGKA,
+    coverImage: '/assets/images/phu-hin-chom-that-01.png',
+    galleryImages: [
+      '/assets/images/phu-hin-chom-that-01.png',
+      '/assets/images/phu-hin-chom-that-02.jpg',
+      '/assets/images/phu-hin-chom-that-03.jpg',
+    ],
     history:
       'พื้นที่อนุรักษ์ทางธรณีวิทยาและโบราณคดีสำคัญในจังหวัดอุดรธานี โอบล้อมโขดหินทรายรูปร่างประหลาดและแหล่งประวัติศาสตร์ภูพระบาทที่ทรงคุณค่า',
     highlights: ['เสาหินจอมธาตุและหอนางอุสา', 'ภาพเขียนสีโบราณและลานหินทราย', 'จุดชมวิวภูหินจอมธาตุ', 'เส้นทางป่าเต็งรังโบราณ'],
@@ -619,7 +762,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['นครราชสีมา', 'ปราจีนบุรี'],
     primaryProvince: 'นครราชสีมา',
     subRegion: 'ชายแดนตะวันตก-เขาใหญ่',
-    coverImage: IMG_WATERFALL,
+    coverImage: '/assets/images/thap-lan-01.jpg',
+    galleryImages: [
+      '/assets/images/thap-lan-01.jpg',
+      '/assets/images/thap-lan-02.jpeg',
+      '/assets/images/thap-lan-03.jpeg',
+    ],
     history:
       'ส่วนหนึ่งของผืนป่ามรดกโลกดงพญาเย็น-เขาใหญ่ ประกาศจัดตั้งปี พ.ศ. 2524 มีป่าลานธรรมชาติผืนสุดท้ายที่สมบูรณ์ที่สุดของไทยในอำเภอเสิงสางและวังน้ำเขียว',
     highlights: ['ผาเก็บตะวัน อำเภอวังน้ำเขียว', 'ป่าต้นลานธรรมชาติแห่งเดียวในไทย', 'น้ำตกสวนห้อมและน้ำตกม่านฟ้า', 'กิจกรรมปลูกป่าด้วยหนังสติ๊ก'],
@@ -644,7 +792,12 @@ export const ISAN_NATIONAL_PARKS: NationalPark[] = [
     provinces: ['บุรีรัมย์', 'สระแก้ว'],
     primaryProvince: 'บุรีรัมย์',
     subRegion: 'อีสานใต้',
-    coverImage: IMG_PHA_TAEM,
+    coverImage: '/assets/images/ta-phraya-01.png',
+    galleryImages: [
+      '/assets/images/ta-phraya-01.png',
+      '/assets/images/ta-phraya-02.jpeg',
+      '/assets/images/ta-phraya-03.jpeg',
+    ],
     history:
       'ผืนป่ามรดกโลกด้านตะวันออกของกลุ่มป่าดงพญาเย็น-เขาใหญ่ ประกาศจัดตั้งปี พ.ศ. 2539 ครอบคลุมอำเภอโนนดินแดงและละหานทราย จังหวัดบุรีรัมย์ มีปราสาทหินและลานหินตัดโบราณ',
     highlights: ['ช่องตากิ่วและปราสาทบายแบก', 'ลานหินตัดโบราณยุคขอม', 'จุดชมวิวผาแดง', 'เส้นทางดูนกป่าดิบแล้ง'],

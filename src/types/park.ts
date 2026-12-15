@@ -47,6 +47,7 @@ export interface NationalPark {
   primaryProvince: string;
   subRegion: IsanSubRegion;
   coverImage: string;
+  galleryImages?: string[];
   history: string;
   highlights: string[];
   bestSeason: string;

@@ -1,8 +1,10 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   ArrowLeft,
   Calendar,
   CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
   ExternalLink,
   MapPin,
   Mountain,
@@ -36,6 +38,28 @@ export const ParkDetailView: React.FC<ParkDetailViewProps> = ({
 }) => {
   const stamp = stamps[park.id];
   const isStamped = Boolean(stamp);
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  
+  useEffect(() => {
+  setCurrentImageIndex(0);
+}, [park.id]);
+
+const galleryImages =
+  park.galleryImages && park.galleryImages.length > 0
+    ? park.galleryImages
+    : [park.coverImage];
+
+const nextImage = () => {
+  setCurrentImageIndex((prev) =>
+    (prev + 1) % galleryImages.length
+  );
+};
+
+const prevImage = () => {
+  setCurrentImageIndex((prev) =>
+    (prev - 1 + galleryImages.length) % galleryImages.length
+  );
+};
 
   const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${park.coordinates.lat},${park.coordinates.lng}`;
 
@@ -57,16 +81,54 @@ export const ParkDetailView: React.FC<ParkDetailViewProps> = ({
         </div>
       </div>
 
-      {/* Main Editorial Header & Cover */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-        <div className="lg:col-span-7 rounded-2xl overflow-hidden border border-[#E4DFD5] bg-[#EBE6DF] min-h-[280px] lg:min-h-[400px]">
-          <ParkImage
-            src={park.coverImage}
-            alt={park.name}
-            className="w-full h-full object-cover"
-            fallbackTitle={park.name}
-          />
+{/* Main Editorial Header & Cover */}
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+  <div className="lg:col-span-7 relative rounded-2xl overflow-hidden border border-[#E4DFD5] bg-[#EBE6DF] min-h-[280px] lg:min-h-[400px]">
+    <ParkImage
+      src={galleryImages[currentImageIndex]}
+      alt={`${park.name} ภาพที่ ${currentImageIndex + 1}`}
+      className="w-full h-full object-cover"
+      fallbackTitle={park.name}
+    />
+
+    {galleryImages.length > 1 && (
+      <>
+        <button
+          type="button"
+          onClick={prevImage}
+          aria-label="รูปก่อนหน้า"
+          className="absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-black/50 text-white p-2 hover:bg-black/70 transition-colors cursor-pointer"
+        >
+          <ChevronLeft className="w-6 h-6" />
+        </button>
+
+        <button
+          type="button"
+          onClick={nextImage}
+          aria-label="รูปถัดไป"
+          className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-black/50 text-white p-2 hover:bg-black/70 transition-colors cursor-pointer"
+        >
+          <ChevronRight className="w-6 h-6" />
+        </button>
+
+        <div className="absolute bottom-4 left-0 right-0 flex justify-center gap-2">
+          {galleryImages.map((_, index) => (
+            <button
+              key={index}
+              type="button"
+              onClick={() => setCurrentImageIndex(index)}
+              aria-label={`ดูรูปที่ ${index + 1}`}
+              className={`w-2.5 h-2.5 rounded-full transition-colors cursor-pointer ${
+                currentImageIndex === index
+                  ? 'bg-white'
+                  : 'bg-white/50'
+              }`}
+            />
+          ))}
         </div>
+      </>
+    )}
+  </div>
 
         <div className="lg:col-span-5 rounded-2xl border border-[#E4DFD5] bg-[#FBF9F5] p-6 sm:p-8 flex flex-col justify-between">
           <div>
