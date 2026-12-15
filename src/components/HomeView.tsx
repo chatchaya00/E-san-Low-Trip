@@ -1,7 +1,6 @@
 import React from 'react';
 import { ArrowRight, BookOpen, CheckCircle2, Compass, MapPin } from 'lucide-react';
 import { AppView, NationalPark, StampRecord } from '../types/park';
-import { HERO_IMAGE } from '../data/isanParks';
 import { TYPOGRAPHY } from '../styles/typography';
 import { ParkImage } from './ParkImage';
 import { ParkStampSvg } from './ParkStampSvg';
@@ -120,7 +119,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
         <div className="lg:col-span-6 relative rounded-2xl overflow-hidden border border-[#E4DFD5] min-h-[300px] lg:min-h-[420px]">
           <ParkImage
-            src={HERO_IMAGE}
+            src={parks.find((park) => park.id === 'phu-kradueng')?.coverImage || ''}
             alt="ทิวทัศน์ทะเลหมอกยามเช้าบนผาหินทราย อุทยานแห่งชาติภูกระดึง"
             className="w-full h-full lg:h-full object-cover"
             fallbackTitle="อุทยานแห่งชาติภูกระดึง"
